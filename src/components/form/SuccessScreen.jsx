@@ -3,7 +3,11 @@ function SuccessScreen({ nombre, onReset }) {
     <section className="mx-auto flex min-h-screen max-w-4xl items-center px-4 py-10 sm:px-6 lg:px-8">
       <article className="w-full rounded-[2rem] border border-amber-100 bg-[#fff7ed]/95 p-8 text-slate-900 shadow-[0_30px_90px_-55px_rgba(122,73,11,0.48)] ring-1 ring-amber-200/70 md:p-10">
         <header className="mb-6 space-y-4">
-          <p className="inline-flex rounded-full bg-amber-100 px-4 py-1 text-sm font-semibold text-amber-800 shadow-sm shadow-amber-100/40">
+          <p className="coffee-badge inline-flex rounded-full bg-amber-100 px-4 py-1 text-sm font-semibold text-amber-800 shadow-sm shadow-amber-100/40">
+            <svg className="coffee-icon" viewBox="0 0 24 24" fill="none" aria-hidden>
+              <path d="M3 7h13v5a4 4 0 01-4 4H7a4 4 0 01-4-4V7z" stroke="#7C4A12" strokeWidth="0.8" strokeLinecap="round" strokeLinejoin="round" />
+              <path d="M20 9.5a3.5 3.5 0 01-3.5 3.5" stroke="#7C4A12" strokeWidth="0.8" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
             Envío exitoso
           </p>
           <h1 className="text-3xl font-semibold tracking-tight text-slate-950 sm:text-4xl">
